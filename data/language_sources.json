@@ -1,0 +1,22 @@
+{
+  "english": {
+    "title": "Alice’s Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "url": "https://www.gutenberg.org/ebooks/11",
+    "download_url": "https://www.gutenberg.org/ebooks/11.txt.utf-8",
+    "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+    "retrieval_date": "2026-10-21",
+    "selected_sentences": 40,
+    "procedure": "First 40 unique, single-sentence paragraphs of 8–60 whitespace-delimited words after narrative start; seed 142 permutation, first 20 dev, last 20 test. Dutch prose must begin Ik/Hy/De/Het/Een/Maar/Door/Verbrugge/Havelaar/Tine to exclude list fragments and embedded foreign-language verse. No model-based filtering."
+  },
+  "dutch": {
+    "title": "Max Havelaar",
+    "author": "Multatuli",
+    "url": "https://www.gutenberg.org/ebooks/11024",
+    "download_url": "https://www.gutenberg.org/ebooks/11024.txt.utf-8",
+    "sha256": "9cf9f2efa248146886505437f30f0f8fe906384b77bea7ac91ff72c347de1a9c",
+    "retrieval_date": "2026-10-21",
+    "selected_sentences": 40,
+    "procedure": "First 40 unique, single-sentence paragraphs of 8–60 whitespace-delimited words after narrative start; seed 142 permutation, first 20 dev, last 20 test. Dutch prose must begin Ik/Hy/De/Het/Een/Maar/Door/Verbrugge/Havelaar/Tine to exclude list fragments and embedded foreign-language verse. No model-based filtering."
+  }
+}
